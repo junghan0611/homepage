@@ -30,6 +30,8 @@ entwurf
 
 **가든 ID는 형제의 생일이자 다시 부를 주소입니다.** 모델이나 창 위치가 아니라, 하네스가 가진 실제 세션에 연결된 기록이 주소의 근거입니다.
 
+**물음 부름 불응 부릉.** 묻고, 형제에게 말을 건넵니다. Entwurf가 전달을 거절하면 그 까닭을 알려줍니다. **부릉은 따로.** 새 형제를 여는 건 또 다른 부탁입니다. 형제가 제 주소를 알려 오면 그곳으로 말을 겁니다.
+
 {{< hextra/feature-grid cols="2" >}}
   {{< hextra/feature-card icon="sparkles" title="열기" subtitle="entwurf_fresh_call — 새 형제를 보이는 창이나 탭에 부릅니다. 그 형제가 보내는 콜백으로 새 주소를 확인합니다." >}}
   {{< hextra/feature-card icon="share" title="말하기" subtitle="entwurf_v2 — 살아 있는 형제에게 각 하네스의 경로로 말을 건넵니다. 잠든 형제를 깨우지는 않습니다." >}}
@@ -51,7 +53,7 @@ Claude와 Antigravity ACP에는 같은 기준을 두되, 지원 버전과 관측
 
 ## 어디서 만나고 더 읽을까
 
-tmux나 Herdr TUI에서 함께 일합니다. Herdr TUI 안에서 같은 ID로 돌아오기는 제한된 실사용 관측에 근거합니다. [설치·업그레이드](https://github.com/junghan0611/entwurf/blob/main/docs/setup-clean-host.md) · [Herdr TUI](https://github.com/junghan0611/entwurf/blob/main/plugins/herdr/README.md) · [Herdr App·core](https://github.com/junghan0611/entwurf/blob/main/plugins/herdr-core/README.md) · [Orca](https://github.com/junghan0611/entwurf/blob/main/plugins/orca/README.md).
+tmux, Herdr TUI, Herdr Core에서 각자의 하네스를 유지하며 함께 일합니다. 작업면마다 지원과 검증 범위가 다릅니다. [작업면별 지원과 검증 범위](https://github.com/junghan0611/entwurf/blob/main/docs/workbench-rails.md)에서 확인할 수 있습니다. [설치·업그레이드](https://github.com/junghan0611/entwurf/blob/main/docs/setup-clean-host.md) · [Herdr TUI](https://github.com/junghan0611/entwurf/blob/main/plugins/herdr/README.md) · [Herdr App·core](https://github.com/junghan0611/entwurf/blob/main/plugins/herdr-core/README.md) · [Orca](https://github.com/junghan0611/entwurf/blob/main/plugins/orca/README.md).
 
 <img src="/projects/entwurf/entwurf-demo.gif" width="1126" height="764" alt="Herdr에서 Pi와 네이티브 Claude Code가 협업하는 원본 데모" loading="lazy" style="max-width: 100%; height: auto; border-radius: 0.75rem;">
 

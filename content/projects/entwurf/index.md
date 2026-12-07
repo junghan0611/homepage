@@ -30,6 +30,8 @@ A sibling that has spent hours reading the code has that conversation. A sibling
 
 **A garden ID is a sibling's birthday and the address you call it back by.** The address comes from the record that ties it to a native session, not from the model or the position of a window.
 
+**물음 부름 불응 부릉** — Ask, call a sibling, name the refusal; start only on a separate request. If Entwurf refuses to deliver a message, it says why. Opening a new sibling is a separate request. Once that sibling calls back with its address, you can speak to it there.
+
 {{< hextra/feature-grid cols="2" >}}
   {{< hextra/feature-card icon="sparkles" title="Open" subtitle="entwurf_fresh_call — Call a new sibling into a visible window or tab. Its own callback confirms the new address." >}}
   {{< hextra/feature-card icon="share" title="Message" subtitle="entwurf_v2 — Reach a live sibling through its harness's delivery route. A message does not wake a dormant sibling." >}}
@@ -51,7 +53,7 @@ Claude and Antigravity ACP are held to the same standard; the [ACP guide](https:
 
 ## Where to meet and what to read next
 
-Work together in tmux or the Herdr TUI. Same-ID return inside the Herdr TUI rests on limited live observations. [Install and upgrade](https://github.com/junghan0611/entwurf/blob/main/docs/setup-clean-host.md) · [Herdr TUI](https://github.com/junghan0611/entwurf/blob/main/plugins/herdr/README.md) · [Herdr App and core](https://github.com/junghan0611/entwurf/blob/main/plugins/herdr-core/README.md) · [Orca](https://github.com/junghan0611/entwurf/blob/main/plugins/orca/README.md).
+Work together in tmux, the Herdr TUI or Herdr Core without giving up your own harness. Support and verification differ by workbench; see the [workbench support and evidence table](https://github.com/junghan0611/entwurf/blob/main/docs/workbench-rails.md). [Install and upgrade](https://github.com/junghan0611/entwurf/blob/main/docs/setup-clean-host.md) · [Herdr TUI](https://github.com/junghan0611/entwurf/blob/main/plugins/herdr/README.md) · [Herdr App and core](https://github.com/junghan0611/entwurf/blob/main/plugins/herdr-core/README.md) · [Orca](https://github.com/junghan0611/entwurf/blob/main/plugins/orca/README.md).
 
 <img src="/projects/entwurf/entwurf-demo.gif" width="1126" height="764" alt="Original demo of Pi and native Claude Code working together in Herdr" loading="lazy" style="max-width: 100%; height: auto; border-radius: 0.75rem;">
 
