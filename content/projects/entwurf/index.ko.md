@@ -53,7 +53,9 @@ Claude와 Antigravity ACP에는 같은 기준을 두되, 지원 버전과 관측
 
 ## 어디서 만나고 더 읽을까
 
-tmux, Herdr TUI, Herdr Core에서 각자의 하네스를 유지하며 함께 일합니다. 작업면마다 지원과 검증 범위가 다릅니다. [작업면별 지원과 검증 범위](https://github.com/junghan0611/entwurf/blob/main/docs/workbench-rails.md)에서 확인할 수 있습니다. [설치·업그레이드](https://github.com/junghan0611/entwurf/blob/main/docs/setup-clean-host.md) · [Herdr TUI](https://github.com/junghan0611/entwurf/blob/main/plugins/herdr/README.md) · [Herdr App·core](https://github.com/junghan0611/entwurf/blob/main/plugins/herdr-core/README.md) · [Orca](https://github.com/junghan0611/entwurf/blob/main/plugins/orca/README.md).
+**작업대는 달라도, 형제를 부르는 말은 같습니다.** tmux 창, Herdr TUI 탭, Herdr Core 터미널에서 형제마다 자기 하네스를 그대로 씁니다. 로컬 Herdr App에 표시된 Core 터미널에서 부를 때, 옵션을 켜면 새 형제를 호출자 탭 바로 옆에 둘 수 있습니다. 형제가 열렸는지, 탭이 옆에 놓였는지, 새 형제가 자기 주소를 알려 왔는지, 첫 답이 왔는지는 각각 따로 확인합니다. [옆 탭에서 만난 기록](https://github.com/junghan0611/entwurf/releases/tag/v0.76.0) · [작업면별 지원과 검증 범위](https://github.com/junghan0611/entwurf/blob/main/docs/workbench-rails.md).
+
+[설치·업그레이드](https://github.com/junghan0611/entwurf/blob/main/docs/setup-clean-host.md) · [Herdr TUI](https://github.com/junghan0611/entwurf/blob/main/plugins/herdr/README.md) · [Herdr App·core](https://github.com/junghan0611/entwurf/blob/main/plugins/herdr-core/README.md) · [Orca](https://github.com/junghan0611/entwurf/blob/main/plugins/orca/README.md).
 
 <img src="/projects/entwurf/entwurf-demo.gif" width="1126" height="764" alt="Herdr에서 Pi와 네이티브 Claude Code가 협업하는 원본 데모" loading="lazy" style="max-width: 100%; height: auto; border-radius: 0.75rem;">
 

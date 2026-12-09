@@ -53,7 +53,9 @@ Claude and Antigravity ACP are held to the same standard; the [ACP guide](https:
 
 ## Where to meet and what to read next
 
-Work together in tmux, the Herdr TUI or Herdr Core without giving up your own harness. Support and verification differ by workbench; see the [workbench support and evidence table](https://github.com/junghan0611/entwurf/blob/main/docs/workbench-rails.md). [Install and upgrade](https://github.com/junghan0611/entwurf/blob/main/docs/setup-clean-host.md) · [Herdr TUI](https://github.com/junghan0611/entwurf/blob/main/plugins/herdr/README.md) · [Herdr App and core](https://github.com/junghan0611/entwurf/blob/main/plugins/herdr-core/README.md) · [Orca](https://github.com/junghan0611/entwurf/blob/main/plugins/orca/README.md).
+**Different workbenches, the same way to call a sibling.** Each sibling keeps its own harness in a tmux window, a Herdr TUI tab or a Herdr Core terminal. When calling from a Core terminal shown in the local Herdr App, you can opt to place the new sibling in the tab next to the caller's. Launch, adjacent placement, the sibling's callback with its address, and the first reply are separate observations. [Adjacent-tab test record](https://github.com/junghan0611/entwurf/releases/tag/v0.76.0) · [Workbench support and evidence table](https://github.com/junghan0611/entwurf/blob/main/docs/workbench-rails.md).
+
+[Install and upgrade](https://github.com/junghan0611/entwurf/blob/main/docs/setup-clean-host.md) · [Herdr TUI](https://github.com/junghan0611/entwurf/blob/main/plugins/herdr/README.md) · [Herdr App and core](https://github.com/junghan0611/entwurf/blob/main/plugins/herdr-core/README.md) · [Orca](https://github.com/junghan0611/entwurf/blob/main/plugins/orca/README.md).
 
 <img src="/projects/entwurf/entwurf-demo.gif" width="1126" height="764" alt="Original demo of Pi and native Claude Code working together in Herdr" loading="lazy" style="max-width: 100%; height: auto; border-radius: 0.75rem;">
 
